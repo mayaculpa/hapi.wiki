@@ -1,4 +1,0 @@
-The hapi platform is composed of several layers. From lowest level to highest, they are:
-+ Remote Terminal Unit (RTU). This code is written in Arduino C and targeted at the Arduino Mega 2560. It runs on the RTU and so is technically firmware. The RTU code executes commands, interfaces with sensors and controls and communicates with the Master Controller.
-+ Master Controller. The master controller code is written in python. While it is targeted to the Raspberry Pi 3, it will run on nearly any computer. The master controller code handles scheduling, hardware validation and communicating with 1 or more RTUs.
-+ User Experience. The user experience is written in Python and Kivy. It is a cross platform application that allows the user to interface with the master controller.
