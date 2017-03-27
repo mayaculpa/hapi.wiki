@@ -2,12 +2,12 @@
 
 [http://hapihq.com/](http://hapihq.com/)
 
-1. <a href="#whats">What's HAPI Project?</a>
+1. <a href="#whats">What's The HAPI Project?</a>
 2. <a href="#problems">What problems does it solve?</a>
 3. <a href="#helping">How can I help?</a>
 
 <a name="whats" />
-<h3>What's HAPI Project?</h3>
+<h3>What's The HAPI Project?</h3>
 
 Our purpose is to develop a suite of tools that will allow people to grow a variety of food in diverse environments. Our primary focus is on building intelligent automation for hydroponics and aquaponics. Imagine systems in your garage, basement or local community center that can churn out strawberries and kale, year-round with minimal expertise, expense and effort. That’s what we’re shooting for.</p>
 
