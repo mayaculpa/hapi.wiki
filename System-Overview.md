@@ -43,9 +43,10 @@
     </ul>
 
 <a name="dumb" />
+  <p>[MARKED TO BE REVIEWED]</p>
   <h2>Dumb Module (former RTU)</h2>
   <p>Dumb Modules aren't really dumb. Indeed they're quite good to run everything we need to an actual working and functional Remote Terminal Unit. Although they have less capabilities if compared with Smart Modules. Until now we're currently working with Arduino Mega 2560.</p>
   <p>We're making plans to include NodeMCU support as well.</p>
   <a name="dumb-req" />
   <h3>System Requirements</h3>
-    <p></p>
+    <p>Will be updated soon</p>
