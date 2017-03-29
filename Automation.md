@@ -1,4 +1,4 @@
-<h1>Automation</h1>
+<h1>Overview</h1>
 <p><a href="http://hapihq.com">The HAPI Project</a></p>
 
 <ul>
