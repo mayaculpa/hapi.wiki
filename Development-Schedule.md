@@ -7,8 +7,8 @@ Rollout 1 will be the first significant release of HAPI technologies. It will in
 
 ### OBJECTIVES
 
-Deploy an open source, production-level sensing, alerting and analytics capability
-Create awareness of the project in order to attract potential contributors and partners
+* Deploy an open source, production-level sensing, alerting and analytics capability
+* Create awareness of the project in order to attract potential contributors and partners
 
 # Rollout 2 Estimated release date: Mid-July 2017
 
