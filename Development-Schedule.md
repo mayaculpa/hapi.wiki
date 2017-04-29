@@ -1,5 +1,5 @@
 ![](http://hapihq.com/wp-content/uploads/2017/04/production_schedule.png)
-# Rollout 1 Estimated release date: Early June 2017
+# Rollout 1: Estimated release Early June 2017
 
 ## Primary Components
 
@@ -10,7 +10,7 @@ Rollout 1 will be the first significant release of HAPI technologies. It will in
 * Deploy an open source, production-level sensing, alerting and analytics capability
 * Create awareness of the project in order to attract potential contributors and partners
 
-# Rollout 2 Estimated release date: Mid-July 2017
+# Rollout 2: Estimated release Mid-July 2017
 
 ## Primary Components
 
@@ -30,7 +30,7 @@ Support for ESP-based Modules will be released to provide for lower cost “dumb
 * Extend platform usability through greater flexibility for powering modules
 * Give the user a viable management tool (FMS) that we can promote in the Google Play Store
 
-# Rollout 3 Estimated release date: Late-August 2017
+# Rollout 3: Estimated release Late-August 2017
 
 ## Primary Components
 
@@ -48,7 +48,7 @@ Support for approximately 3 new sensor types.
 * Provide a solid platform for managing site assets such as pumps, lights, valves.
 * Deliver a zero-footprint appliance for dehydrating food products
 
-# Rollout 4 Estimated release date: Mid-October 2017
+# Rollout 4: Estimated release Mid-October 2017
 
 ## Primary Components
 
@@ -62,7 +62,7 @@ Two new Sustainability Appliances will be released. The Solar Thermal Unit (STU)
 * Facility feasibility and food safety will be increased through the production of clean water.
 * The geographical range/potential of food production facilities will be expanded through increased data communications capabilities.
 
-# Rollout 5 Estimated release date: Mid-December 2017
+# Rollout 5: Estimated release Mid-December 2017
 
 ## Primary Components
 
