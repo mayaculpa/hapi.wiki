@@ -3,7 +3,7 @@
 
 ## Primary Components
 
-Rollout 1 will be the first significant release of HAPI technologies. It will include the Smart Module software hardware including: Auto-discovery, Scheduling, Alerts. Five sensor types will be supported. Basic cloud-based analytics will be deployed using InfluxDB and Grafana.
+Rollout 1 will be the first significant release of HAPI technologies. It will include the Smart Module software and hardware including: Auto-discovery, Scheduling, Alerts. Five sensor types will be supported. Basic cloud-based analytics will be deployed using InfluxDB and Grafana.
 
 ### OBJECTIVES
 
