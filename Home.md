@@ -7,9 +7,13 @@
 3. <a href="#helping">How can I help?</a>
 
 <a name="whats" />
-<h3>What's the HAPI Project?</h3>
+<h3>Vision</h3>
 
-Our purpose is to develop a suite of tools that will allow people to grow a variety of food in diverse environments. Our primary focus is on building intelligent automation for hydroponics and aquaponics. Imagine systems in your garage, basement or local community center that can churn out strawberries and kale, year-round with minimal expertise, expense and effort. That’s what we’re shooting for.</p>
+We have a plan to transform conventional agriculture from one of the top polluting activities on Earth to zero-footprint, autonomous food production. Imagine friendly robots growing and raising organic, non-gmo food for you, your family and community. 
+
+The first step towards that vision is an integrated suite of sensors and controls. We call it an automation platform. Once this first stage of the vision is complete, we’ll begin adding “sustainable appliances”; equipment that integrates with the automation platform and fulfills key aspects of food production from generating heat from sunlight, to cleaning recycled water, to dehydrating produce. The design of these appliances is focused on minimizing the energy, water and labor inputs for food production.
+
+With a constant stream of data flowing from indoor farms and a diverse array of sustainable appliances, we’ll unleash true food system transformation by developing the intelligent algorithms that will maximize production while minimizing cost.</p>
 
 <a name="problems" />
 <h3>What problems does it solve?</h3>
