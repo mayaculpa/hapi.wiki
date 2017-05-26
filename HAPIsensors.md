@@ -12,6 +12,12 @@ Smoke/Fire
 ### Air Temperature, Humidity
 DHT22 is a low cost humidity and temperature sensor with a single wire digital interface.
 https://www.sparkfun.com/products/10167
+
+***
+![](https://github.com/ozarchie/hapi/blob/master/readme/DHT22.png)
+
+***
+
 ### CO2 / O2 levels
 
 ## Water
