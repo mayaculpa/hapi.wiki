@@ -5,7 +5,7 @@
 ## Hardware
 ## Software
 # HAPInode
-## Hardware
+
 ## Software
 ## Integration with HAPImodule
 # Communications
