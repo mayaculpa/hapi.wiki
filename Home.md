@@ -1,10 +1,20 @@
-# HAPInode
+# HAPI
 ![](https://github.com/mayaculpa/hapi/blob/master/readme/hapi.png)
+## Overview
+# HAPImodule
 ## Hardware
 ## Software
-## Integration to HAPImodule
+# HAPInode
+## Hardware
+## Software
+## Integration with HAPImodule
+# Communications
+## Autodiscovery
 ## MQTT
-### Sensors
-### Controls
-### Commands
-### Responses
+## Network Time
+## Analytics
+# HAPIsensors
+## Sensors
+## Controls
+## Commands
+## Responses
