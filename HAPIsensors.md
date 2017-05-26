@@ -14,7 +14,7 @@ DHT22 is a low cost humidity and temperature sensor with a single wire digital i
 https://www.sparkfun.com/products/10167
 
 ***
-![](https://github.com/ozarchie/hapi/blob/master/readme/DHT22.jpg)
+![](https://github.com/ozarchie/hapi/blob/master/readme/dht22.jpg)
 
 ***
 
