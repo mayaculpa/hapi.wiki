@@ -5,7 +5,7 @@
 ## Hardware
 ## Software
 # HAPInode
-
+# [Hardware](https://github.com/ozarchie/hapi/wiki/Hardware)
 ## Software
 ## Integration with HAPImodule
 # Communications
