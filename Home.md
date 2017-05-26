@@ -1,7 +1,7 @@
 # HAPI
 ![](https://github.com/mayaculpa/hapi/blob/master/readme/hapi.png)
 ## Overview
-# HAPImodule
+# 
 ## Hardware
 ## Software
 # HAPInode
