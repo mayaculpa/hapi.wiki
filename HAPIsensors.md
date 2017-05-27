@@ -25,7 +25,8 @@ https://www.sparkfun.com/products/11050
 
 ***
 ## Light Intensity
-lux
+A photocell (also called a photodetector, photo resistor, CdS or photoconductive cell) changes resistance depending on the amount of light it is exposed to.
+
 ![LightSensor](https://github.com/ozarchie/hapi/blob/master/readme/LightSensor.jpg)
 
 ***
