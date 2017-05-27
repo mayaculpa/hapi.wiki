@@ -1,5 +1,5 @@
 # Sensors
-Sensors for the Arduino family can be sourced from many places. This guide gives the names for the most common devces and their reference item from a major arduino supplier. The can be found at much reduced cost on supplier websites such as ebay, banggood, and alibaba.
+Sensors for the Arduino family can be sourced from many places. This guide gives the names for the most common devces and their reference item from a major arduino supplier. They can be found at much reduced cost on supplier websites such as ebay, banggood, and alibaba.
 
 
 
