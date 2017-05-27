@@ -26,6 +26,7 @@ https://www.sparkfun.com/products/11050
 ***
 ## Light Intensity
 lux
+![LightSensor](https://github.com/ozarchie/hapi/blob/master/readme/LightSensor.jpg)
 
 ***
 
