@@ -1,10 +1,13 @@
 # Overview
+In the HAPI system devices are either modules or nodes. Both types of devices can have sensors and controls attached to them. Modules are based on Raspberry Pis, while nodes are based on arduinos.  
+The philosophy is that any module can be the master module and assume the role of local broker. Nodes never do this.  
 The communication of sensor data or control commands relies on the MQTT protocol.
 This protocol has two important modes called publishing and subscribing.  
 A HAPI device can publish its sensor data and subscribe to controls for action.  
 A HAPI device could also subscribe to sensor data for processing and generate controls based on schedules or on data values.  
   
 A HAPImodule can both publish and subscribe to data as well as publish and subscribe to controls.  
+A HAPImodule can also assume the role of the MQTT broker.
 A HAPInode can only publish data and subscribe to controls.  
 
 # device naming
