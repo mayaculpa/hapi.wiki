@@ -23,21 +23,25 @@ HAPInodes have a name of the form HNnxxxxxx, where HNn identifies that this is a
 In arduino with a WiFi module, the mac address is found using:  
 `mac = WiFi(mac); `  
 ## MQTT topics
-Each topic is built from the nature of the topic, the activity to be undertaken, and optionally, the deviceID and the assetID.
-The first part is the nature of the topic, e.g. STATUS, ASSET, EXCEPTION, CONFIG.
-The next part is the activity associated with that topic, e.g. QUERY, RESPONSE, SET, CLEAR
+Each topic is built from the nature of the topic, the activity to be undertaken, and optionally, the deviceID and the assetID.  
+The first part is the nature of the topic, e.g. STATUS, ASSET, EXCEPTION, CONFIG  
+The next part is the activity associated with that topic, e.g. QUERY, RESPONSE, SET, CLEAR  
+## Sample topics
 ### Status Query
 Query the status of ALL devices  
-STATUS/QUERY/  
+topic: STATUS/QUERY/  
+message: {"device": "*"} 
 ### Status Response
-STATUS/RESPONSE/HN1123456  
+topic: STATUS/RESPONSE/HN1123456  
 Message contains JSON encoded fields identifying the device, name, and assets.  
-Msg: {"device": "HN1123456", "name": "TomatoBay1", "Asset": "[hum,tmp,wtm,lux]"}
+message: {"device": "HN1123456", "name": "TomatoBay1", "Asset": "[hum, tmp, wtm, lux]"}  
+Note that multiple messages may be generated to identify all the assets associated with a device, as the maximum MQTT payload length is limited to approximately 96 bytes, or 128 byte message length.
 ### Asset Query
 Query the value of the hum (humidity) asset of all devices with humidity assets  
-ASSET/QUERY/+/hum  
+topic: ASSET/QUERY/+/hum  
+message: {"device": "*"}  
 ### Asset Response
-ASSET/RESPONSE/HN1123456/hum  
+topic: ASSET/RESPONSE/HN1123456/hum  
 Message contains JSON encoded fields identifying the device, time, asset value, and units.  
-Msg: {"device": "HN1123456", "time": 123456, "hum": 67, "units": "%"}
+message: {"device": "HN1123456", "time": 123456, "hum": 67, "units": "%"}
  
