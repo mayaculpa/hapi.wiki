@@ -1,4 +1,4 @@
-![The HAPI Project](/blob/master/readme/hapi.png)
+![The HAPI Project](readme/hapi.png)
 
 [http://hapihq.com/](http://hapihq.com/)
 
