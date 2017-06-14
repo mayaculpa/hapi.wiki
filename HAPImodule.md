@@ -6,6 +6,6 @@ A minimum HAPiZ module consists of a Raspberry Pi Zero, a real-time-clock (DS323
 
 ***
 
-![Minimal HAPiZ](https://github.com/ozarchie/hapi/blob/master/readme/HAPImodule.png)
+![Minimal HAPiZ](https://github.com/mayaculpa/hapi/blob/master/readme/HAPImodule.png)
 
 ***

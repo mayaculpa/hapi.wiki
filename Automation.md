@@ -9,7 +9,7 @@
     <li><ul><li><a href="#dumb-req">System Requirements<a></li></ul></li>
 </ul>  
 
-![System Overview](/../../readme/system-overview.png)
+![System Overview](https://github.com/mayaculpa/hapi/blob/master/readme/system-overview.png)
 <p>Please be advised: This image is representing a previous design of the project. We're currently redesigning it and we'll update the image as soon as possible.</p>
 <a name="systemoverview" />  
   <h2>System Overview</h2>

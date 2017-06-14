@@ -7,7 +7,7 @@ DHT22 is a low cost humidity and temperature sensor with a single wire digital i
 https://www.sparkfun.com/products/10167
 
 ***
-![](https://github.com/ozarchie/hapi/blob/master/readme/dht22.jpg)
+![](https://github.com/mayaculpa/hapi/blob/master/readme/dht22.jpg)
 
 ***
 
@@ -17,7 +17,7 @@ https://www.sparkfun.com/products/10167
 
 ## Water
 ### Temperature
-The 18B20 is a sealed digital temperature probe that precisely measures temperatures in wet environments with a simple 1-Wire interface. 
+The 18B20 is a sealed digital temperature probe that precisely measures temperatures in wet environments with a simple 1-Wire interface.
 https://www.sparkfun.com/products/11050
 ### pH
 ### TDS/EC
@@ -27,7 +27,7 @@ https://www.sparkfun.com/products/11050
 ## Light Intensity
 A photocell (also called a photodetector, photo resistor, CdS or photoconductive cell) changes resistance depending on the amount of light it is exposed to.
 
-![LightSensor](https://github.com/ozarchie/hapi/blob/master/readme/LightSensor.jpg)
+![LightSensor](https://github.com/mayaculpa/hapi/blob/master/readme/LightSensor.jpg)
 
 ***
 

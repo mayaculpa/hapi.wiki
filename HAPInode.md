@@ -5,6 +5,6 @@ The preferred development module is (https://learn.sparkfun.com/tutorials/esp32-
 
 
 ***
-![HAPInode prototype electronics](https://github.com/ozarchie/hapi/blob/master/readme/HAPInode.png)
+![HAPInode prototype electronics](https://github.com/mayaculpa/hapi/blob/master/readme/HAPInode.png)
 
 ***
